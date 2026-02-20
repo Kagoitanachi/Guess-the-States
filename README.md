@@ -1,0 +1,1 @@
+In this project I create easy fun game "Guess the states" , where you need to write every state in USA correctly. If you don't know some state , you can finish it at any time and in the folder of the project you will get a .txt file which will have the states you didn't guess correctly.
